@@ -45,8 +45,8 @@ def add_local_bg_video(video_path):
     except Exception as e:
         st.caption(f"(Background video not loaded: {e})")
 
-# 👉 Update the path below to your local video file if needed
-add_local_bg_video(r"C:\AQSAAPP\6755152-uhd_2160_3840_25fps.mp4")
+
+add_local_bg_video(6755152-uhd_2160_3840_25fps.mp4")
 
 # ================== TITLE ==================
 st.markdown(
@@ -1074,3 +1074,4 @@ with tab2:
 """)
 
 # -------------------- END TAB2 (MULTI-FAULT) --------------------
+
