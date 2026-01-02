@@ -46,7 +46,7 @@ def add_local_bg_video(video_path):
         st.caption(f"(Background video not loaded: {e})")
 
 
-add_local_bg_video(6755152-uhd_2160_3840_25fps.mp4")
+add_local_bg_video("6755152-uhd_2160_3840_25fps.mp4")
 
 # ================== TITLE ==================
 st.markdown(
@@ -1074,4 +1074,5 @@ with tab2:
 """)
 
 # -------------------- END TAB2 (MULTI-FAULT) --------------------
+
 
